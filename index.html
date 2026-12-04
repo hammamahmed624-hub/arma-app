@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زيارات أرما</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="زيارات أرما">
+<meta name="theme-color" content="#1f9e4a">
+<style>
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:#fff;color:#14300c;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+.b{padding:24px}
+img{width:150px;height:150px;border-radius:28px;border:1px solid #e3ece5}
+h1{font-size:24px;margin:18px 0 22px}
+a.btn{display:inline-block;background:#1f9e4a;color:#fff;text-decoration:none;font-size:18px;font-weight:700;padding:14px 38px;border-radius:14px}
+</style>
+</head>
+<body>
+<div class="b">
+<img src="icon-192.png" alt="">
+<h1>زيارات أرما</h1>
+<a class="btn" id="go" href="https://script.google.com/macros/s/AKfycbziF3u2ET_-lTL08Ed15TTDtkPsdmUVymJ6beweOX44tKM6D8wdbVT878BbRIWfG2Ha/exec">فتح التطبيق</a>
+</div>
+<script>
+(function(){
+var st=(window.navigator.standalone===true)||(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches);
+if(st){window.location.replace(document.getElementById('go').href);}
+})();
+</script>
+</body>
+</html>

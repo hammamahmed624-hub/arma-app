@@ -31,5 +31,8 @@ var st=(window.navigator.standalone===true)||(window.matchMedia&&window.matchMed
 if(st){window.location.replace(document.getElementById('go').href);}
 })();
 </script>
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+</script>
 </body>
 </html>
